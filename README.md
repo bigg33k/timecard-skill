@@ -94,3 +94,7 @@ transcripts, but only for transcripts it has already read, which the plugin does
 
 `scripts/verify.sh` runs every check. `src/transcript.ts` is the only file that knows Claude Code's
 transcript format, which is undocumented and may change.
+
+## License
+
+[MIT](LICENSE)

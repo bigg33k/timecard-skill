@@ -1,6 +1,7 @@
 {
   "name": "timecard",
   "version": "0.3.0",
+  "license": "MIT",
   "private": true,
   "description": "Tracks your time and Claude's time from Claude Code transcripts",
   "type": "module",

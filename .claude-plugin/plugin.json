@@ -1,5 +1,6 @@
 {
   "name": "timecard",
   "version": "0.3.0",
+  "license": "MIT",
   "description": "Tracks your time and Claude's time on each project, from Claude Code's own transcripts"
 }
