@@ -1,0 +1,18 @@
+{
+  "description": "Saves new time to the ledger in the background when a session starts",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/timecard",
+            "args": ["ingest", "--quiet"],
+            "async": true,
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

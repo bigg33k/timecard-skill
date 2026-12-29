@@ -1,0 +1,23 @@
+{
+  "name": "timecard",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Tracks your time and Claude's time from Claude Code transcripts",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "timecard": "bin/timecard.ts"
+  },
+  "scripts": {
+    "lint": "biome check --error-on-warnings .",
+    "typecheck": "tsc --noEmit",
+    "verify": "scripts/verify.sh"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
