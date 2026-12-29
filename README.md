@@ -1,7 +1,12 @@
 # timecard
 
 Works out how long you and Claude spent on each project, from the transcripts Claude Code already
-keeps. Nothing leaves your computer, and nothing needs to be started or stopped.
+keeps. There is nothing to start or stop.
+
+It integrates with [timesheet](https://github.com/bigg33k/timesheet), a small self-hosted app for
+tracking time by client and creating invoices. Map a project to a client, and timecard can send its
+daily hours there once you approve them. This is optional: reports work without it, and nothing is
+sent anywhere else.
 
 ```bash
 bin/timecard report          # today; also yesterday, week, month, all
@@ -37,10 +42,13 @@ bin/timecard map ~/dev/sense --name "Sense" --subfolders
 bin/timecard map ~/dev/games --ignore                  # leave out of reports
 ```
 
-Clients come from the timesheet app at `TIMECARD_TIMESHEET_URL` (default
+Clients come from the [timesheet](https://github.com/bigg33k/timesheet) app at `TIMECARD_TIMESHEET_URL` (default
 `http://localhost:3001`). Mapping changes past reports too, and can be changed at any time.
 
 ## Billing
+
+Billing needs [timesheet](https://github.com/bigg33k/timesheet) running. Follow its README to set it
+up, and add your clients there first. It has no login, so keep it on a network you trust.
 
 ```bash
 bin/timecard preview week                # shows what would be sent, and sends nothing
